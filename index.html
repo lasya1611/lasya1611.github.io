@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lasya Lattala - Graduate Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter & Raleway -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Raleway', sans-serif;
+        }
+        .section-separator {
+            border-top: 1px solid #e5e7eb;
+        }
+        /* Style for the mobile menu transition */
+        .mobile-menu {
+            transition: max-height 0.5s ease-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .mobile-menu.active {
+            max-height: 500px; /* A large enough value to ensure the menu fully expands */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-gray-900">Lasya Lattala</a>
+            <!-- Desktop Menu -->
+            <div class="space-x-6 hidden md:block">
+                <a href="#about" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">About</a>
+                <a href="#education" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Education</a>
+                <a href="#experience" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Experience</a>
+                <a href="#projects" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Projects</a>
+                <a href="#skills" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Skills</a>
+                <a href="#research" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Research & Certifications</a>
+                <a href="#leadership" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Leadership</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="menu-button" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="mobile-menu md:hidden bg-white shadow-md">
+            <div class="px-4 py-2 space-y-2 flex flex-col items-center">
+                <a href="#about" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">About</a>
+                <a href="#education" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Education</a>
+                <a href="#experience" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Experience</a>
+                <a href="#projects" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Projects</a>
+                <a href="#skills" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Skills</a>
+                <a href="#research" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Research & Certifications</a>
+                <a href="#leadership" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Leadership</a>
+                <a href="#contact" class="block w-full text-center py-2 text-gray-600 hover:bg-gray-100 rounded transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section id="hero" class="bg-gradient-to-r from-indigo-800 to-indigo-600 py-20 md:py-32 text-white">
+            <div class="container mx-auto px-4 text-center">
+                <div class="flex flex-col md:flex-row items-center justify-center">
+                    <div class="w-48 h-48 rounded-full overflow-hidden mb-8 md:mb-0 md:mr-10 shadow-2xl border-4 border-white transform transition-transform duration-300 hover:scale-105">
+                        <!-- Placeholder image for profile picture -->
+                        <img src="https://placehold.co/400x400/fff/3B82F6?text=LL" alt="Profile Picture" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">Hello, I'm Lasya Lattala.</h1>
+                        <p class="text-lg md:text-xl mb-6 max-w-2xl mx-auto font-light">
+                            A results-oriented and analytical finance professional with a M.Sc. in Global Finance and Analytics.
+                        </p>
+                        <!-- Updated link to view resume -->
+                        <a href="https://your-resume-link-here.pdf" target="_blank" class="bg-white text-indigo-800 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105">View My Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-16 md:py-24 bg-white section-separator">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">About Me</h2>
+                <div class="text-center text-gray-700">
+                    <p class="mb-4 leading-relaxed text-lg">
+                        My professional journey is a testament to my adaptability and passion for growth. While my master’s in finance has honed my analytical and data-driven mindset, my diverse extracurricular and leadership roles have shaped me into a confident and creative problem-solver. I thrive in dynamic environments, whether it’s coordinating a major college event, leading a community social project, or using my eye for design to create a compelling presentation. I believe that my ability to combine creative thinking with analytical rigor allows me to approach any challenge from a unique and impactful perspective.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-16 md:py-24 bg-gray-100 section-separator">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Education</h2>
+                <div class="space-y-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Christ University</h3>
+                        <p class="text-lg text-gray-700 mb-2">M.Sc. in Global Finance and Analytics</p>
+                        <p class="text-gray-500">2025</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">St. Joseph's College</h3>
+                        <p class="text-lg text-gray-700 mb-2">B. Com</p>
+                        <p class="text-gray-500">2023</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internships/Experience Section -->
+        <section id="experience" class="py-16 md:py-24 bg-white section-separator">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Internships</h2>
+                <div class="space-y-8">
+                    <!-- Internship 1: KPMG India (April 2025 - June 2025) -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Deal Advisory- M&A Taxation Intern</h3>
+                            <span class="text-sm text-gray-500 mt-2 md:mt-0">April 2025 - June 2025</span>
+                        </div>
+                        <p class="text-lg text-gray-700 font-semibold mb-2">KPMG India</p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Performed tax due diligence for two multinational companies in the infrastructure sector.</li>
+                            <li>Prepared key financial documents including IRLs, financial snapshots, and step plans.</li>
+                            <li>Analyzed financial data and generated reports to provide impactful, data-driven insights for strategic decision-making.</li>
+                        </ul>
+                    </div>
+                    <!-- Internship 2: VNG Technologies -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Research Intern</h3>
+                            <span class="text-sm text-gray-500 mt-2 md:mt-0">February 2025 - April 2025</span>
+                        </div>
+                        <p class="text-lg text-gray-700 font-semibold mb-2">VNG Technologies</p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Conducted extensive market and competitor research across four distinct industries, identifying key trends and competitive advantages.</li>
+                            <li>Synthesized research findings into data-driven insights, which were presented in three internal strategy presentations and used to draft strategy documents.</li>
+                        </ul>
+                    </div>
+                    <!-- Internship 3: KPMG India (June 2024 - July 2024) -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Deal Advisory- M&A Taxation Intern</h3>
+                            <span class="text-sm text-gray-500 mt-2 md:mt-0">June 2024 - July 2024</span>
+                        </div>
+                        <p class="text-lg text-gray-700 font-semibold mb-2">KPMG India</p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Supported deal insights by conducting research on a variety of sectors including hospitality, retail real estate, and data centers.</li>
+                            <li>Assisted the team with financial analysis, presentation updates, and case study preparations for over five projects.</li>
+                        </ul>
+                    </div>
+                    <!-- Internship 4: Spectra Consultancy Services -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">HR Intern</h3>
+                            <span class="text-sm text-gray-500 mt-2 md:mt-0">August 2022 - October 2022</span>
+                        </div>
+                        <p class="text-lg text-gray-700 font-semibold mb-2">Spectra Consultancy Services</p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Managed a database of over 200 candidates and coordinated over 20 interviews, significantly improving the recruitment process.</li>
+                            <li>Screened and shortlisted over 50 applications, contributing to the efficient talent acquisition pipeline.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 md:py-24 bg-gray-100 section-separator">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Academic Projects</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project Item 1 -->
+                    <div class="bg-white rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+                        <img src="https://placehold.co/600x400/fff/3B82F6?text=Financial+Risk+Model" alt="Financial Risk Model Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Financial Risk Model for Asian Paints Limited</h3>
+                            <p class="text-gray-600 text-sm mb-4">Developed a comprehensive financial risk model to assess the company’s stability and future performance. This project showcases my ability to apply advanced analytical techniques to real-world business scenarios.</p>
+                        </div>
+                    </div>
+                    <!-- Project Item 2 -->
+                    <div class="bg-white rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+                        <img src="https://placehold.co/600x400/fff/9ca3af?text=Union+Budget+Analysis" alt="Union Budget Analysis Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Analysis of Union Budget</h3>
+                            <p class="text-gray-600 text-sm mb-4">Conducted a detailed year-wise analysis of the Union Budget from 2021-22 to 2023-24, highlighting key trends and financial implications. The resulting report demonstrates my proficiency in macroeconomic analysis and financial reporting.</p>
+                        </div>
+                    </div>
+                    <!-- Project Item 3 -->
+                    <div class="bg-white rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+                        <img src="https://placehold.co/600x400/fff/d1d5db?text=Behavioral+Finance+Course" alt="Behavioral Finance Course Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Behavioral Finance Mock MOOC Course</h3>
+                            <p class="text-gray-600 text-sm mb-4">Designed a course on behavioral finance, showcasing my ability to synthesize complex information into an engaging, educational format. This project highlights my skills in communication and content creation.</p>
+                        </div>
+                    </div>
+                    <!-- Project Item 4 -->
+                    <div class="bg-white rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+                        <img src="https://placehold.co/600x400/fff/3B82F6?text=Financial+Analysis" alt="Financial Analysis Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Financial Analysis Reports</h3>
+                            <p class="text-gray-600 text-sm mb-4">Performed in-depth financial analysis of publicly traded companies, including DLF, Bosch, and Bajaj Auto, using the Du Pont analysis framework. This work demonstrates my practical knowledge of financial statement analysis and corporate finance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16 md:py-24 bg-white section-separator">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Skills & Expertise</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Core Competencies -->
+                    <div class="bg-gray-100 p-6 rounded-2xl shadow-md">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">Core Competencies</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-bullseye text-sky-500"></i><span class="font-medium">Strategic Planning</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-lightbulb text-sky-500"></i><span class="font-medium">Problem-Solving</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-comments text-sky-500"></i><span class="font-medium">Communication</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-chalkboard-teacher text-sky-500"></i><span class="font-medium">Presentation & Public Speaking</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-exchange-alt text-sky-500"></i><span class="font-medium">Adaptability</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-users-cog text-sky-500"></i><span class="font-medium">Event Coordination</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-user-tie text-sky-500"></i><span class="font-medium">Leadership</span></li>
+                        </ul>
+                    </div>
+                    <!-- Creative Skills -->
+                    <div class="bg-gray-100 p-6 rounded-2xl shadow-md">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">Creative Skills</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-camera text-sky-500"></i><span class="font-medium">Photography</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-paint-brush text-sky-500"></i><span class="font-medium">Art & Design (Sketches, Artwork, Crafts)</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-couch text-sky-500"></i><span class="font-medium">Interior Designing</span></li>
+                        </ul>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-6 text-center">Analytical & Technical Skills</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-chart-line text-sky-500"></i><span class="font-medium">Financial Statement Analysis</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-calculator text-sky-500"></i><span class="font-medium">Financial Modeling & Valuation</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-database text-sky-500"></i><span class="font-medium">Data Analysis</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-chart-area text-sky-500"></i><span class="font-medium">Market Research</span></li>
+                            <li class="flex items-center space-x-3 text-lg"><i class="fas fa-pencil-alt text-sky-500"></i><span class="font-medium">Report Writing</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Tools Section (separate for clarity) -->
+                <div class="mt-8 bg-gray-100 p-6 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">Tools</h3>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                        <li class="flex items-center justify-center space-x-2 text-lg"><i class="far fa-file-excel text-sky-500"></i><span>MS Excel</span></li>
+                        <li class="flex items-center justify-center space-x-2 text-lg"><i class="far fa-file-powerpoint text-sky-500"></i><span>MS PowerPoint</span></li>
+                        <li class="flex items-center justify-center space-x-2 text-lg"><i class="fas fa-chart-bar text-sky-500"></i><span>Power BI</span></li>
+                        <li class="flex items-center justify-center space-x-2 text-lg"><i class="fas fa-dollar-sign text-sky-500"></i><span>Bloomberg Terminal</span></li>
+                        <li class="flex items-center justify-center space-x-2 text-lg"><i class="fas fa-table text-sky-500"></i><span>Tableau</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="py-16 md:py-24 bg-gray-100 section-separator">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Research & Publications</h2>
+                <div class="space-y-8">
+                    <!-- Presented Research -->
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Presented Research</h3>
+                        <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-200">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">"Exploring The Influence of Ethnicity and Environmental Values on Eco-Entrepreneurship"</h4>
+                            <p class="text-lg text-gray-700 mb-2">Published in the IEEE 2024 International Conference on TQCEBT.</p>
+                            <p class="text-gray-600 leading-relaxed">
+                                This paper explores the complex interplay between demographic factors and entrepreneurial behavior in the context of sustainable business practices.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Unpublished Research Papers -->
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Unpublished Research Papers</h3>
+                        <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-200">
+                            <ul class="space-y-6">
+                                <li>
+                                    <h4 class="font-bold text-xl text-gray-900">Stock Price Prediction of REITS Stocks in India: A Machine Learning Approach</h4>
+                                    <p class="text-gray-600 mt-1">This paper demonstrates my interest and proficiency in applying advanced machine learning techniques to financial markets.</p>
+                                </li>
+                                <li>
+                                    <h4 class="font-bold text-xl text-gray-900">A Comparative Analysis of AI Talent Hiring</h4>
+                                    <p class="text-gray-600 mt-1">A research project comparing AI talent acquisition strategies across India, the USA, Japan, and Germany. This highlights my skills in international market research and talent dynamics.</p>
+                                </li>
+                                <li>
+                                    <h4 class="font-bold text-xl text-gray-900">Comparative Analysis of Federal Reserve Interest Rate Decisions</h4>
+                                    <p class="text-600 mt-1">Explores the impact of U.S. Federal Reserve decisions on the Indian equity markets (Nifty 50) and exchange rate dynamics (USD/INR). This shows my understanding of global economic relations.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Certifications Sub-section -->
+                    <div class="pt-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Certifications</h3>
+                        <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-200">
+                            <ul class="space-y-4">
+                                <li class="flex items-center space-x-4 text-gray-900">
+                                    <i class="fas fa-certificate text-sky-500 text-2xl"></i>
+                                    <div>
+                                        <h4 class="font-bold text-xl">Bloomberg Market Concepts (BMC)</h4>
+                                        <p class="text-sm text-gray-600">Issued by Bloomberg</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-center space-x-4 text-gray-900">
+                                    <i class="fas fa-certificate text-sky-500 text-2xl"></i>
+                                    <div>
+                                        <h4 class="font-bold text-xl">Financial Modelling and Valuation</h4>
+                                        <p class="text-sm text-gray-600">Issued by Grant Thornton</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-center space-x-4 text-gray-900">
+                                    <i class="fas fa-certificate text-sky-500 text-2xl"></i>
+                                    <div>
+                                        <h4 class="font-bold text-xl">Financial Analytics Program</h4>
+                                        <p class="text-sm text-gray-600">Issued by Grant Thornton</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-center space-x-4 text-gray-900">
+                                    <i class="fas fa-certificate text-sky-500 text-2xl"></i>
+                                    <div>
+                                        <h4 class="font-bold text-xl">NCFM: Financial Market</h4>
+                                        <p class="text-sm text-gray-600">Issued by NSE India</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership & Extracurricular Activities Section -->
+        <section id="leadership" class="py-16 md:py-24 bg-white section-separator">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Leadership & Extracurricular Activities</h2>
+                <div class="space-y-8">
+                    <!-- Activity 1 -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                             <h3 class="text-2xl font-bold text-gray-900">Student Council Representative</h3>
+                            <p class="text-gray-500 mt-2 md:mt-0">Christ University</p>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Managed logistical challenges, including setting up a profitable stall at the last minute and coordinating volunteers.</li>
+                            <li>Promoted the campus to prospective students and parents, demonstrating my skills in communication and promotion.</li>
+                        </ul>
+                    </div>
+                    <!-- Activity 2 -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Office of International Affairs Member & Student Coordinator</h3>
+                             <p class="text-gray-500 mt-2 md:mt-0">Christ University</p>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Managed registrations and marketing for global immersion programs and coordinated a student trip to Ladakh.</li>
+                        </ul>
+                    </div>
+                     <!-- Activity 3 -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Class Representative</h3>
+                             <p class="text-gray-500 mt-2 md:mt-0">St. Joseph's University</p>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Elected representative for two years, acting as a liaison between students and faculty.</li>
+                        </ul>
+                    </div>
+                     <!-- Activity 4 -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Social Service & Community Engagement</h3>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Worked with a group to conduct social work at a farm and a brick factory.</li>
+                            <li>Organized activities for students in an orphanage, highlighting my commitment to social responsibility and teamwork.</li>
+                        </ul>
+                    </div>
+                    <!-- Activity 5 -->
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                            <h3 class="text-2xl font-bold text-gray-900">Event Leadership & Coordination</h3>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Played a key role in organizing several major events, including an HR fest and the Cenfil YouTube club.</li>
+                            <li>Served as an Event Head for Finatex and coordinated an economics fest.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24 bg-gray-100 section-separator">
+            <div class="container mx-auto px-4 max-w-2xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Get in Touch</h2>
+                <div class="bg-white p-8 rounded-2xl shadow-xl">
+                    <p class="text-center mb-4 text-gray-700">Feel free to reach out to me via email, phone, or LinkedIn.</p>
+                    <div class="flex flex-col space-y-4 items-center">
+                        <a href="tel:+918310029985" class="flex items-center space-x-2 text-gray-900 hover:text-sky-500 transition-colors duration-300">
+                            <i class="fas fa-phone"></i>
+                            <span>+91-8310029985</span>
+                        </a>
+                        <a href="mailto:lasya1611@gmail.com" class="flex items-center space-x-2 text-gray-900 hover:text-sky-500 transition-colors duration-300">
+                            <i class="fas fa-envelope"></i>
+                            <span>lasya1611@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/lasya-lattala" target="_blank" class="flex items-center space-x-2 text-gray-900 hover:text-sky-500 transition-colors duration-300">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Lasya Lattala. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
